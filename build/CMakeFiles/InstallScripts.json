@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/data/data/com.termux/files/home/SpaceShooter/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
